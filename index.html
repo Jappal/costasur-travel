@@ -1,0 +1,278 @@
+<!--Juan Antonio Palomo Pozo ASIR-->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CostaSur Travel</title>
+    
+    <!--Vinculo con archivo de estilos css-->
+    <link rel="stylesheet" href="styles.css">  
+
+    <!--Informacion de web con RSS para navegadores y lectores de canales de noticias-->
+    <link rel="alternate" type="application/rss+xml" title="CostaSur Travel RSS" href="feed/rss.xml">
+
+    <!--Precarga tipografia externa-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+
+        <!--Logotipo de la agencia-->
+        <img src="img/logo.gif" alt="Logotipo">
+
+        <!-- Menú de navegación principal -->
+        <nav>
+            <ul class="menu_botones">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#salidas">Salidas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <!-- Sección Inicio -->
+        <section id="inicio">
+            <h1>🏡Inicio</h1>
+            <img class="imagen-banner" src="img/banner.webp" alt="Banner CostaSur Travel">
+            <p>Somos una agencia de viajes especializada en ofrecer a nuestros clientes la mejor experiencia en las
+                mejores
+                ubicaciones de Andalucía.<br>Solo tienes que ponerte en contacto con nosotros para empezar a
+                relajarte y disfrutar de tu viaje.
+            </p>
+            <p>Nuestros destinos incluyen:</p>
+            <ul class="lista-destinos">
+                <li>Almería: Las playas vírgenes y calas de aguas cristalinas del Parque Natural de Cabo de
+                    Gata-Níjar.</li>
+                <li>Cádiz: Las extensas playas de arena dorada y dunas salvajes de la Costa de la Luz, como Bolonia
+                    o Zahara de los
+                    Atunes.</li>
+                <li>Córdoba: Medina Azahara, el yacimiento arqueológico de la ciudad palatina califal a las faldas
+                    de Sierra Morena.
+                </li>
+                <li>Granada: La Costa Tropical, donde pueblos marineros como Almuñécar o Salobreña combinan cálidas aguas mediterráneas, junto a las cumbres y pistas de Sierra Nevada.</li>
+                <li>Huelva: Las kilométricas playas vírgenes de arena fina de la Costa de la Luz, flanqueadas por
+                    dunas y pinares
+                    junto a Doñana.</li>
+                <li>Jaén: Úbeda y Baeza, dos ciudades renacentistas declaradas Patrimonio de la Humanidad por la
+                    UNESCO.</li>
+                <li>Málaga: Las emblemáticas playas y calas de la Costa del Sol, como las de Nerja o Marbella.</li>
+                <li>Sevilla: El Real Alcázar de Sevilla, un magnífico palacio fortificado en pleno corazón de la
+                    capital hispalense.
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- Seccion Destinos -->
+        <section id="destinos">
+            <h1>🏖️Destinos</h1>
+
+            <div class="caja-imagenes">
+                <div class="imagenes-destinos">
+                    <img src="img/cabodegata.jpg" alt="Cabo de Gata">
+                    <p>Cabo de Gata-Níjar</p>
+                </div>
+                <div class="imagenes-destinos">
+                    <img src="img/costadelaluz.jpg" alt="Costa de la Luz">
+                    <p>Costa de la Luz</p>
+                </div>
+                <div class="imagenes-destinos">
+                    <img src="img/sierragranada.jpg" alt="Sierra de Granada">
+                    <p>Sierra de Granada</p>
+                </div>
+                <div class="imagenes-destinos">
+                    <img src="img/costadelsol.jpg" alt="Costa del Sol">
+                    <p>Costa del Sol</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seccion Salidas -->
+        <section id="salidas">
+            <h1>🛬Salidas</h1>
+            <table>
+                <caption>Listado de Destinos y Precios en Andalucía</caption>
+                <!-- Cabecera de la tabla -->
+                <thead>
+                    <tr>
+                        <th>Provincia</th>
+                        <th>Destino</th>
+                        <th>Precio Estimado</th>
+                        <th>Disponibilidad</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="provincia">Almería</td>
+                        <td>Cabo de Gata-Níjar</td>
+                        <td>1,200€</td>
+                        <td>Disponible</td>
+                    </tr>
+                    <tr>
+                        <td class="provincia">Cádiz</td>
+                        <td>Costa de la Luz</td>
+                        <td>1,100€</td>
+                        <td>Disponible</td>
+                    </tr>
+                    <tr>
+                        <td class="provincia">Granada</td>
+                        <td>Sierra Nevada</td>
+                        <td>1,300€</td>
+                        <td>Disponible</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2" class="provincia">Málaga</td>
+                        <td>Costa del Sol</td>
+                        <td>1,400€</td>
+                        <td>Disponible</td>
+                    </tr>
+                    <tr>
+                        <td>Ronda</td>
+                        <td>1,400€</td>
+                        <td>No disponible</td>
+                    </tr>
+                    <tr class="oferta">
+                        <td colspan="3">Oferta especial para grupos en toda Andalucía</td>
+                        <td>-15% dto.</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Seccion contacto -->
+        <section id="contacto">
+            <h1>📝Contacto</h1>
+
+            <!-- Formulario -->
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Envíanos tu consulta</legend>
+
+                    <!-- Campo Nombre obligatorio-->
+                    <div>
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej. Ana García">
+                    </div>
+
+                    <!-- Campo Email oblitagorio-->
+                    <div>
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@correo.com">
+                    </div>
+
+                    <!-- Campo Teléfono (Opcional) -->
+                    <div>
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej.600123456">
+                    </div>
+
+                    <!-- Campo desplegable -->
+                    <div>
+                        <label for="tipo">Motivo de la consulta:</label>
+                        <select id="tipo" name="tipo">
+                            <option value="informacion">Información general</option>
+                            <option value="reserva">Reserva de viaje</option>
+                            <option value="sugerencia">Sugerencia de destino</option>
+                            <option value="atencion">Atención al cliente</option>
+                            <option value="otro">Otros</option>
+                        </select>
+                    </div>
+
+                    <!-- Campo de texto grande para el mensaje -->
+                    <div>
+                        <label for="mensaje">Comentarios:</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" maxlength="250"
+                            placeholder="Máximo 250 caracteres..."></textarea>
+                    </div>
+                    
+                    <!-- Campos medio de contacto -->
+                    <div>
+                        <label>Elige un medio preferido para contactarte:</label>
+                        <input type="radio" id="aceptaremail" name="medio_contacto" value="email" required>
+                        <label for="aceptaremail">Email</label>
+
+                        <input type="radio" id="aceptartelefono" name="medio_contacto" value="telefono" required>
+                        <label for="aceptartelefono">Teléfono</label>
+                    </div>
+                    
+                    <!-- Campo Fecha inicial del viaje -->
+                    <div>
+                        <label for="fecha">Fecha inicial prevista del viaje:</label>
+                        <input id="fecha" type="date" name="fecha_viaje">
+                    </div>
+
+                    <!-- Casillas aceptar noticias/política -->
+                    <div>
+                        <input type="checkbox" id="aceptarpolitica" name="politica" required>
+                        <label for="aceptarpolitica">Acepto la política de privacidad</label>
+                    </div>
+                    <div>
+                        <input type="checkbox" id="aceptarnoticias" name="noticias">
+                        <label for="aceptarnoticias">Acepto recibir noticias y promociones</label>
+                    </div>
+
+                    <!-- Botón de envío -->
+                    <button type="submit">Enviar Consulta</button>
+                </fieldset>
+            </form>
+        </section>
+
+
+    </main>
+    
+    
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-info">
+            <div>
+                <img class="logo_footer" src="img/logo.gif" alt="Logo de la agencia">
+            </div>
+
+            <div class="datos-footer">
+                <p>Datos de la agencia:</p>
+                <p>CostaSur Travel</p>
+                <p>C/Espetos, 123</p>
+                <p>29001 Málaga, España</p>
+                <p>Teléfono: +34 600 123 456</p>
+                <p>Email: info@costasurtravel.com</p>
+
+            </div>
+
+            <div class="datos-footer">
+                <p>Datos del autor:</p>
+                <p>Juan Antonio Palomo Pozo</p>
+                <p>Módulo: LMSGI</p>
+                <p>Curso escolar: 2026-27</p>
+            </div>
+        </div>
+        
+        <hr> <!-- Linea horizontal   -->
+        
+        <!-- Logos con enlaces requeridos -->
+        <br>
+        <div>
+            <a href="feed/rss.xml"><img class="logo_rss" src="img/rss.svg" alt="Canal RSS"></a>
+            <a href="img/verificacionrss.jpg" target="_blank"><img class="logo_w3c" src="img/w3c.webp"
+                    alt="Verificacion RSS"></a>
+            <a href="img/verificacionhtml.jpg" target="_blank"><img class="logo_html5" src="img/html5.webp"
+                    alt="Verificacion HTML"></a>
+            <a href="img/verificacioncss.jpg" target="_blank"><img class="logo_css3" src="img/css3.png"
+                    alt="Verificacion CSS"></a>
+
+        </div>
+        <p>&copy; 2026 CostaSur Travel.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,241 @@
+
+/*Estilos generales, tipografía Caveat y fondo de página */
+body {
+    font-family: "Caveat", cursive; /* Uso la fuente Caveat precargada en el HTML */
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 30px;
+    
+    width: 90%;
+    margin: 0 auto; /* Centra el contenido de la página */
+    
+
+    background-image: url('img/fondo-general.webp');
+    background-size: cover;          /* Hace que la imagen cubra toda la pantalla sin deformarse */
+    background-position: center;     /* Centra la imagen en la pantalla */
+    background-attachment: fixed;    /* Fija el fondo para que no se mueva al hacer scroll */
+    background-repeat: no-repeat;    /* Evita que la imagen se repita */
+
+}
+
+/* Tarjetas contenedoras para secciones y pie de página */
+section, footer {
+    background: #bbd4d4;
+    align-items: center;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgb(4, 20, 1); 
+    text-align: justify; 
+    line-height: 1.7;
+}
+
+/* Títulos de cada sección */
+h1 {
+    color: #0f172a;
+    border-bottom: 5px double #9cc0ee;
+    padding-bottom: 8px;
+}
+
+
+/* Distribución del logo y menú en encabezado */
+header {
+    background: #bbd4d4;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgb(4, 20, 1);
+    display: flex;
+    justify-content: space-between ; /* Alinea los elementos*/
+    align-items: center;
+    padding: 15px 30px;
+    margin: 15px;     
+  }
+
+
+/* Tamaño del logotipo del encabezado */
+  header img {
+    width: 175px;
+    height: auto;
+}
+
+
+/* Menu de navegacion con los requisitos */
+.menu_botones {
+   list-style: none;
+   display: flex;
+   justify-content: flex-end; 
+   align-items: center;
+   gap: 30px;
+   padding: 0;
+   margin: 15px;
+   flex-wrap: wrap; /* Permite que los botones se ajusten a la siguiente línea si no caben en una sola */
+}
+
+/* Apariencia de los botones */
+.menu_botones a {
+   display: inline-block;
+   width: 180px;               
+   height: 54px;
+
+   text-decoration: none;
+   text-align:center;
+   
+   border: 2px solid;
+   border-radius: 8px;  
+   background-color: #0515f8;
+   color:rgb(130, 153, 192);
+}
+
+/* Efecto visual botones */
+.menu_botones a:hover {
+    background-color: #65a0ee;  /* Nuevo color de fondo al pasar el ratón */
+    color: #ffffff;                 /* Nuevo color de texto al pasar el ratón */
+    border-color: #110040;      /* Nuevo color de borde al pasar el ratón */
+    transition: all 0.6s ease;  /* Transición suave para el efecto hover */
+}
+
+/* Estilo de la lista de destinos*/
+.lista-destinos {
+    list-style: square; /* Cambia el estilo de la lista de circulos a cuadrados */
+    padding-left: 15px; /* Añade un poco de espacio a la izquierda */
+    margin-top: 15px; /* Añade un margen superior para separar del párrafo anterior */
+
+}
+
+/* Tarjeta individual por destino */
+.imagenes-destinos {
+    
+    background-color: #7fbac2; /* Fondo azul muy clarito */
+    align-items: center;
+    margin-right: 10px; /* Espacio entre las imágenes */
+    border-radius: 8px; /* Bordes redondeados para las imágenes */
+    box-shadow: 0 4px 6px rgba(22, 22, 22, 0.856); 
+    text-align: center; /* Centra las imágenes dentro de su contenedor */
+    padding: 1px; /* Espacio interno para separar la imagen del borde */
+    
+}   
+
+/* Imagen adaptada dentro de cada destino */
+.imagenes-destinos img {
+    width: 100%;
+    height: auto;
+}
+
+/* Imagen adaptada del banner*/
+.imagen-banner {
+    width: 100%;
+    height: auto;
+}
+
+/* Distribucion de destinos en 2 columnas*/
+.caja-imagenes {
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); /* Ajusta automáticamente el número de columnas según el tamaño de la pantalla */
+    gap: 20px; /* Espacio entre las imágenes cuando se ajustan a la siguiente línea */
+}  
+
+/* Efecto visual al pasar el ratón sobre las imagenes de los destinos */
+.imagenes-destinos:hover {
+    transform: translateY(-8px) scale(1.02); /* Se eleva 8px y crece un 2% */
+    transition: all 0.4s ease; /* Transición suave para el efecto hover */
+    box-shadow: 0 15px 30px rgba(10, 10, 10, 0.9); /* Sombra */
+}
+
+/* Estilos para la tabla salidas/precios */
+table {
+    width: 100%;
+    border-radius: 8px; /* Bordes redondeados para la tabla */
+    margin-top: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 1); /* Sombra ligera para la tabla */
+}
+
+/* Titulo de la tabla */
+caption{
+    font-size: 100%;
+    font-weight: bold;
+    color: #3c4047;
+    background-color: #b3c4db;
+    border-radius: 8px 8px 0 0;
+    margin-bottom: 50px;
+    text-align: center; /* Centra el texto del caption*/
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1); /* Sombra en el caption */
+}
+
+/* Estilo encabezado de la tabla */
+th {
+    background-color: #b3c4db;
+    color: #3b3e46;
+    padding: 10px;
+    text-align: center; 
+}
+
+/* Estilo datos de la tabla */
+td {
+    font-family: Arial;
+    border: 1px solid #b3c4db;
+}
+
+/* Estilo datos de la tabla clase provincia para diferenciar la primera columna*/
+td.provincia {
+    background-color: #7a8da7;
+    color: #3b3e46;
+    padding: 10px;
+    text-align: center; 
+    font-weight: bold;
+}
+    
+/* Estilo última fila */
+tr.oferta {
+    background-color: #77b489;
+    color: #3b3e46;
+    padding: 10px;
+    text-align: center; 
+}
+
+/* Tamaños logos */
+.logo_footer {
+    width: 240px;
+    height: auto;
+}
+
+.logo_rss  {
+    width: 30px;
+    height:auto;
+}
+.logo_w3c  {
+    width: 60px;
+    height:auto;
+}
+
+.logo_html5  {
+    width: 30px;
+    height:auto;
+}
+
+.logo_css3  {
+    width: 35px;
+    height:auto;
+}
+
+/* Disposicion horizontal de logo, datos agencia y autor */
+.footer-info {
+    display: flex;
+    gap: 45px;
+    flex-wrap: wrap;    
+}
+
+/* Adapto tamaño a la altura del logo */
+.datos-footer {
+    font-size: 80%;
+    line-height: 50%;
+}
+
+/* Estilo caja de texto del formulario*/
+textarea {
+    width: 100%;          /* Ocupa todo el ancho disponible de su contenedor */
+    min-height: 150px;    /* Altura amplia para leer bien lo escrito */
+    padding: 10px;        /* Separa el texto de los bordes */
+    box-sizing: border-box; /* Evita que el padding haga que se salga */
+    resize: vertical;     /* Permite estirarlo hacia abajo si escribes mucho */
+}
+
