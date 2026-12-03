@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>CostaSur Travel - Noticias y Novedades</title>
+        <link>../index.html</link>
+        <atom:link href="rss.xml" rel="self" type="application/rss+xml" />
+        <description>Canal RSS de CostaSur Travel con ofertas, escapadas y novedades turísticas.</description>
+        <language>es</language>
+        <managingEditor>juanantonio.palomo@juntadeandalucia.es (CostaSur Travel)</managingEditor>
+        <pubDate>Thu, 19 Nov 2026 14:00:00 +0100</pubDate>
+
+        <!-- Categorías obligatorias del canal -->
+        <category>Ofertas</category>
+        <category>Grandes Viajes</category>
+        <category>Fines de semana</category>
+        <category>Novedades</category>
+
+        <!-- 1. Primera entrada: Temporada de Ski en Sierra Nevada -->
+        <item>
+            <title>Arranca la temporada de esquí en Sierra Nevada con CostaSur Travel</title>
+            <category>Novedades</category>
+            <pubDate>Thu, 19 Nov 2026 12:00:00 +0100</pubDate>
+            <description><![CDATA[Preparamos escapadas y paquetes completos para disfrutar de la nueva temporada de esquí en Sierra Nevada, con forfait, alojamiento y traslado desde la costa.]]></description>
+            <link>../index.html#salidas</link>
+            <guid isPermaLink="false">Costasur-Sierra-Nevada-2026</guid>
+            <enclosure url="../img/sierragranada.jpg" length="720128" type="image/jpeg" />
+        </item>
+
+        <!-- 2. Segunda entrada: Tendencias de turismo 2026 -->
+        <item>
+            <title>Nuevas tendencias apuntan en 2026 a un turismo más inteligente, emocional y a medida</title>
+            <description><![CDATA[TIS define el viajero de 2026, que se inspira en las redes sociales y diseña sus experiencias con IA, en un contexto de transformación hacia el turismo regenerativo.]]></description>
+            <category>Novedades</category>
+            <author>EXPRESO@expreso.es (EXPRESO)</author>
+            <pubDate>Sun, 11 Jan 2026 00:00:00 +0100</pubDate>
+            <link>https://www.expreso.info/noticias/bazar/110444_nuevas_tendencias_apuntan_en_2026_un_turismo_mas_inteligente_emocional_y</link>
+            <guid isPermaLink="true">https://www.expreso.info/noticias/bazar/110444_nuevas_tendencias_apuntan_en_2026_un_turismo_mas_inteligente_emocional_y</guid>
+        </item>
+    </channel>
+</rss>
+
+<!--Juan Antonio Palomo Pozo-->
